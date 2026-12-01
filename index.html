@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Mohammed Muzammiloddin, a beginner web developer learning HTML and CSS.">
+  <title>Mohammed Muzammiloddin | Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header class="navbar">
+    <a href="#home" class="logo">Mohammed<span>M.</span></a>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </label>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="hello">Hello, I'm</p>
+      <h1>Mohammed Muzammiloddin</h1>
+      <h2>Aspiring Web Developer</h2>
+      <p class="intro">I build clean, responsive websites using HTML and CSS.</p>
+      <div class="buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      
+      <img src="images/me.jpg" alt="Photo of Mohammed" class="avatar">
+    </div>
+  </section>
+
+  
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <p class="about-text">
+      I'm a beginner web developer who loves turning ideas into real websites.
+      I have completed my first HTML project and I'm now learning CSS to create
+      modern, responsive layouts. Next, I plan to learn JavaScript.
+    </p>
+  </section>
+
+  
+  <section id="skills" class="section alt">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><h3>HTML5</h3><div class="bar"><span style="width:70%"></span></div></div>
+      <div class="skill-card"><h3>CSS3 (learning)</h3><div class="bar"><span style="width:40%"></span></div></div>
+      <div class="skill-card"><h3>Responsive Design (learning)</h3><div class="bar"><span style="width:30%"></span></div></div>
+      <div class="skill-card"><h3>JavaScript (next)</h3><div class="bar"><span style="width:10%"></span></div></div>
+    </div>
+  </section>
+
+  
+  <section id="projects" class="section">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="thumb thumb-1">HTML</div>
+        <div class="card-body">
+          <h3>Mohd's Restaurant Website</h3>
+          <p>A multi-section restaurant site in HTML: menu tables, chef profiles, reviews, opening hours and an embedded map.</p>
+          <a href="https://wonderful-entremet-cd3326.netlify.app" class="link" target="_blank" rel="noopener">View live project &rarr;</a>
+        </div>
+      </article>
+
+      <article class="project-card soon">
+        <div class="thumb thumb-soon">+</div>
+        <div class="card-body">
+          <h3>This Portfolio</h3>
+          <p>Built with HTML and CSS using Flexbox, Grid and media queries. Next up: adding CSS styling to the restaurant site.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  
+  <section id="contact" class="section alt">
+    <h2 class="section-title">Contact Me</h2>
+    <!-- Option 1 (works now, no setup): opens the visitor's email app -->
+    <p class="mail-line">Email me at
+      <a class="link" href="mailto:mohammedmalikshah6386gmail.com">youremail@example.com</a>
+    </p>
+
+     
+    <form class="contact-form" action="https://formspree.io/f/xaeogzlz" method="POST">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Your email" required>
+      <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Mohammed Muzammiloddin. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
